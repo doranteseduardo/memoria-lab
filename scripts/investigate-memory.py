@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build separate probes; preserve the classroom apps and original benchmark."""
 from pathlib import Path
-import subprocess,shutil,os,json,selectors,signal,time,fcntl,argparse
+import subprocess,shutil,os,json,selectors,signal,time,fcntl,argparse,plistlib
 ROOT=Path(__file__).resolve().parents[1]
 WORK=ROOT/'build/memory-probe'
 OUT=ROOT/'artifacts/memory-investigation'
@@ -11,6 +11,9 @@ lock=open(ROOT/'build/benchmark.lock','w');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.
 def run(*cmd):subprocess.run(list(map(str,cmd)),check=True,cwd=ROOT)
 # Add measurements to a temporary copy of the shared AppKit host.
 host=(ROOT/'shared/native/macos-host.m').read_text()
+# The default probe restores the old halo for comparison with the corrected app.
+host=host.replace('self.trace.focusRingType=NSFocusRingTypeNone;', 'self.trace.focusRingType=getenv("LAB_DIAG_NO_FOCUS_RING")?NSFocusRingTypeNone:NSFocusRingTypeDefault;')
+host=host.replace('[self.window makeFirstResponder:nil];', '')
 marker='static NSTextField *label('
 probe=r'''
 #include <malloc/malloc.h>
@@ -43,7 +46,6 @@ inject=r'''
     }
 '''
 host=host.replace(needle,inject+'\n'+needle)
-host=host.replace('self.trace.delegate=self;', 'self.trace.delegate=self; if(getenv("LAB_DIAG_NO_FOCUS_RING"))self.trace.focusRingType=NSFocusRingTypeNone;')
 (WORK/'host.m').write_text(host)
 run('clang','-O2','-fobjc-arc','-I',ROOT/'shared/native','-c',WORK/'host.m','-o',WORK/'host.o')
 run('clang','-O2','-c',ROOT/'shared/native/metrics.c','-o',WORK/'metrics.o')
@@ -58,6 +60,10 @@ for engine,exe in [('Rust',rust/'target/release/memoria-lab-rust'),('Eskiu',WORK
     if app.exists():shutil.rmtree(app)
     shutil.copytree(ROOT/f'build/Memoria Lab {engine}.app',app)
     shutil.copy2(exe,app/'Contents/MacOS/engine')
+    info_path=app/'Contents/Info.plist';info=plistlib.loads(info_path.read_bytes())
+    info['CFBundleIdentifier']=f'edu.memorialab.probe.{engine.lower()}'
+    info['CFBundleName']=f'Memory Probe {engine}'
+    info_path.write_bytes(plistlib.dumps(info))
     run('codesign','--force','--deep','--sign','-',app)
 records=[]
 for i in range(args.runs):

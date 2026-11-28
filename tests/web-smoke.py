@@ -21,7 +21,11 @@ for link in page.links:
     if not u.path:continue
     with urlopen('http://127.0.0.1:4173/'+u.path) as response:assert response.status==200,link;count+=1
 with urlopen('http://127.0.0.1:4173/benchmark.json') as r:d=json.load(r)
-assert len(d['runs'])==81
+expected=3*9*d['configuration']['runsPerEngine']
+assert len(d['runs'])==expected
+assert d['configuration']['nativeFocusRing']=='none'
+for engine in ['Rust','Eskiu']:
+    assert all(r['ui']['focusRing']=='none' for r in d['runs'] if r['engine']==engine)
 for p in [root/'web/dist/index.html',root/'web/dist/site.mjs',root/'shared/frontend/index.html',root/'shared/frontend/app.mjs',root/'shared/native/macos-host.m',root/'README.md']:
     assert not any(c in p.read_text() for c in ['·','—','–']),p
-print(f'{count} local resources OK, section anchors OK, 81 benchmark records, requested punctuation removed.')
+print(f'{count} local resources OK, section anchors OK, {expected} benchmark records, requested punctuation removed.')

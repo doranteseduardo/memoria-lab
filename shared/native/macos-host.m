@@ -49,6 +49,8 @@ static NSTextField *label(NSString *text,CGFloat size,BOOL bold){NSTextField *v=
     self.capacity=[self popup:@[@"1",@"2",@"3",@"4",@"5",@"6",@"7",@"8"] action:@selector(configChanged:)];[self.capacity selectItemAtIndex:2];
     [self.simPanel addArrangedSubview:[self row:@[label(@"Escenario",14,NO),self.preset,label(@"Política",14,NO),self.policy,label(@"Marcos",14,NO),self.capacity,label(@"TLB: 2 entradas / LRU",14,NO)]]];
     self.trace=[NSTextField textFieldWithString:@"1, 2, 3, 1, 4, 2, 5"];self.trace.font=[NSFont monospacedSystemFontOfSize:16 weight:NSFontWeightRegular];self.trace.delegate=self;
+    // Keep editing and selection, without the bitmap-based AppKit focus halo.
+    self.trace.focusRingType=NSFocusRingTypeNone;
     [self.simPanel addArrangedSubview:self.trace];[self.trace.widthAnchor constraintEqualToAnchor:self.simPanel.widthAnchor].active=YES;
     self.play=[self button:@"Reproducir" action:@selector(playPause:)];
     [self.simPanel addArrangedSubview:[self row:@[[self button:@"Siguiente acceso" action:@selector(step:)],self.play,[self button:@"Reiniciar" action:@selector(configChanged:)],[self button:@"Exportar CSV" action:@selector(export:)]]]];
@@ -67,6 +69,7 @@ static NSTextField *label(NSString *text,CGFloat size,BOOL bold){NSTextField *v=
     [self.realPanel addArrangedSubview:label(@"El archivo temporal usa MAP_PRIVATE y copy-on-write. Se escribe un byte por página del SO. Límite de reserva: 256 MiB. Liberar devuelve la región con munmap.",14,NO)];
     self.error=label(@"",14,YES);self.error.textColor=NSColor.systemRedColor;[stack addArrangedSubview:self.error];
     [self configChanged:nil];[self.window center];[self.window makeKeyAndOrderFront:nil];[NSApp activateIgnoringOtherApps:YES];
+    [self.window makeFirstResponder:nil];
     if(getenv("LAB_BENCHMARK")){self.benchStage=-1;self.benchTimer=[NSTimer scheduledTimerWithTimeInterval:2.5 target:self selector:@selector(bench:) userInfo:nil repeats:YES];}
 }
 - (void)pause { [self.timer invalidate];self.timer=nil;self.play.title=@"Reproducir"; }
@@ -135,7 +138,7 @@ static NSTextField *label(NSString *text,CGFloat size,BOOL bold){NSTextField *v=
     NSArray *stages=@[@"idle",@"reserve",@"touch25",@"touch100",@"release",@"file",@"filetouch",@"filerelease",@"done"];
     if(self.benchStage==0)proof=[self proof];
     switch(self.benchStage){case 1:self.simPanel.hidden=YES;self.realPanel.hidden=NO;[self reserve:nil];break;case 2:[self touch25:nil];break;case 3:[self touch100:nil];break;case 4:[self releaseRegion:nil];break;case 5:[self file:nil];break;case 6:[self touch100:nil];break;case 7:[self releaseRegion:nil];break;}
-    NSDictionary *record=@{@"stage":stages[self.benchStage],@"metrics":snapshot(),@"proof":proof};NSData *line=[NSJSONSerialization dataWithJSONObject:record options:0 error:nil];printf("LAB_BENCH %s\n",[[[NSString alloc] initWithData:line encoding:NSUTF8StringEncoding] UTF8String]);fflush(stdout);
+    NSDictionary *record=@{@"stage":stages[self.benchStage],@"metrics":snapshot(),@"proof":proof,@"ui":@{@"focusRing":self.trace.focusRingType==NSFocusRingTypeNone?@"none":@"native",@"keyWindow":@(self.window.isKeyWindow),@"appActive":@(NSApp.isActive)}};NSData *line=[NSJSONSerialization dataWithJSONObject:record options:0 error:nil];printf("LAB_BENCH %s\n",[[[NSString alloc] initWithData:line encoding:NSUTF8StringEncoding] UTF8String]);fflush(stdout);
     if(self.benchStage==8){[self.benchTimer invalidate];self.benchTimer=nil;}
 }
 - (BOOL)applicationShouldTerminateAfterLastWindowClosed:(NSApplication*)sender{return YES;}
@@ -144,7 +147,17 @@ static NSTextField *label(NSString *text,CGFloat size,BOOL bold){NSTextField *v=
 int lab_run(const char *path,const char *title){
     @autoreleasepool {
         [NSApplication sharedApplication];NSApp.appearance=[NSAppearance appearanceNamed:NSAppearanceNameAqua];[NSApp setActivationPolicy:NSApplicationActivationPolicyRegular];
-        NSMenu *menu=[NSMenu new];NSMenuItem *appItem=[NSMenuItem new];[menu addItem:appItem];NSMenu *sub=[NSMenu new];[sub addItemWithTitle:@"Quit Memoria Lab" action:@selector(terminate:) keyEquivalent:@"q"];appItem.submenu=sub;NSApp.mainMenu=menu;
+        NSMenu *menu=[NSMenu new];NSMenuItem *appItem=[NSMenuItem new];[menu addItem:appItem];NSMenu *sub=[NSMenu new];[sub addItemWithTitle:@"Quit Memoria Lab" action:@selector(terminate:) keyEquivalent:@"q"];appItem.submenu=sub;
+        NSMenuItem *editItem=[[NSMenuItem alloc] initWithTitle:@"Edición" action:nil keyEquivalent:@""];
+        NSMenu *edit=[[NSMenu alloc] initWithTitle:@"Edición"];
+        [edit addItemWithTitle:@"Deshacer" action:@selector(undo:) keyEquivalent:@"z"];
+        NSMenuItem *redo=[edit addItemWithTitle:@"Rehacer" action:@selector(redo:) keyEquivalent:@"z"];redo.keyEquivalentModifierMask=NSEventModifierFlagCommand|NSEventModifierFlagShift;
+        [edit addItem:NSMenuItem.separatorItem];
+        [edit addItemWithTitle:@"Cortar" action:@selector(cut:) keyEquivalent:@"x"];
+        [edit addItemWithTitle:@"Copiar" action:@selector(copy:) keyEquivalent:@"c"];
+        [edit addItemWithTitle:@"Pegar" action:@selector(paste:) keyEquivalent:@"v"];
+        [edit addItemWithTitle:@"Seleccionar todo" action:@selector(selectAll:) keyEquivalent:@"a"];
+        editItem.submenu=edit;[menu addItem:editItem];NSApp.mainMenu=menu;
         LabDelegate *delegate=[LabDelegate new];delegate.title=[NSString stringWithUTF8String:title];NSApp.delegate=delegate;[NSApp run];
     }return 0;
 }
