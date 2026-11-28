@@ -19,7 +19,13 @@ Se abre cada app por separado. La interfaz resuelve Belady con FIFO y LRU y comp
 | Escritura del archivo | Un byte por página; copy-on-write |
 | Liberación del archivo | `munmap` |
 
-Se consulta el tamaño de página al SO. La reserva se mantiene entre etapas. La prueba se repite tres veces, rotando el orden de las apps.
+Se consulta el tamaño de página al SO. La reserva se mantiene entre etapas. La prueba se repite seis veces, rotando el orden de las apps.
+
+## Estado de la interfaz
+
+Las dos apps nativas desactivan el halo del campo con `NSFocusRingTypeNone` y arrancan sin enfocarlo. El halo generaba buffers gráficos que cambiaban el RSS entre lanzamientos. El benchmark registra su configuración y comprueba que esté desactivado. Las apps conservan la edición, el cursor y la selección de texto. Electron arranca sin enfocar campos de entrada.
+
+La primera medición se conserva en `artifacts/benchmark-original.json`. Su estado de foco no estaba controlado. El diagnóstico está en `docs/CAUSA_MEMORIA.md`.
 
 ## Métricas
 
@@ -29,7 +35,7 @@ Se consulta el tamaño de página al SO. La reserva se mantiene entre etapas. La
 - Fallos y page-ins: contadores acumulados de `TASK_EVENTS_INFO`.
 - Tamaño de la app: bytes de los archivos del bundle, excluyendo enlaces simbólicos.
 
-En cada etapa se toman cinco muestras de RSS, separadas por 150 ms. El valor de una ejecución es su mediana. La web muestra la mediana de las tres ejecuciones y su rango.
+En cada etapa se toman cinco muestras de RSS, separadas por 150 ms. El valor de una ejecución es su mediana. La web muestra la mediana de las seis ejecuciones y su rango.
 
 ## Alcance
 

@@ -1,6 +1,6 @@
 # Memoria virtual y gestión de memoria
 
-Resumen del PDF proporcionado, “Clase conversacional - Software de Sistemas y Sistemas Operativos”, sesiones 21, 22 y 23. Duración: 90 minutos.
+Conceptos y ejercicios basados en “Clase conversacional - Software de Sistemas y Sistemas Operativos”.
 
 La memoria virtual da a cada proceso un espacio de direcciones independiente de la cantidad de RAM. Una página pertenece al espacio virtual; un marco pertenece a la memoria física. La paginación por demanda carga las páginas cuando se necesitan.
 
@@ -60,8 +60,10 @@ El simulador muestra el patrón de fallos. Para observar hiperpaginación real t
 
 `mmap` incorpora un archivo al espacio virtual del proceso. El SO gestiona la carga de las páginas accedidas. Así se puede trabajar por partes con un archivo mayor que la RAM disponible. La localidad y la lectura anticipada influyen en el resultado.
 
-## Cierre y tarea
+## Ejercicios
 
-Pide al grupo explicar la diferencia entre direcciones virtuales y RAM, entre TLB y residencia, y entre FIFO y LRU. Después, resuelve la cadena de Belady con las tres políticas y ambos tamaños. Entrega seis trazas, una tabla y media cuartilla de conclusiones.
+Explica la diferencia entre direcciones virtuales y RAM, entre TLB y residencia, y entre FIFO y LRU. Después, resuelve la cadena de Belady con FIFO, LRU y Óptimo, primero con tres marcos y después con cuatro.
 
-El PDF señala que la cadena de 60 referencias de la sesión 23 no estaba transcrita. El laboratorio utiliza las cadenas explícitas del material.
+Entrega las seis trazas, una tabla de totales y media cuartilla de conclusiones. Explica cada reemplazo, por qué FIFO puede tener más fallos con cuatro marcos y cómo se relaciona el conjunto de trabajo con la memoria disponible.
+
+Usa las cadenas de referencias incluidas en este documento y comprueba tus resultados con el simulador.

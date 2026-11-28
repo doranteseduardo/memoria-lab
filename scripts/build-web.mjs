@@ -6,5 +6,5 @@ for(const f of ['index.html','style.css'])fs.copyFileSync(path.join(root,'shared
 const sim=fs.readFileSync(path.join(root,'shared/simulator.mjs'),'utf8').replaceAll('export ','');
 const app=fs.readFileSync(path.join(root,'shared/frontend/app.mjs'),'utf8').split('\n').slice(1).join('\n');
 fs.writeFileSync(path.join(lab,'app.js'),sim+'\n'+app);
-fs.copyFileSync(path.join(root,'artifacts/benchmark.json'),path.join(root,'dist/benchmark.json'));
+for(const name of ['benchmark.json','benchmark-original.json'])fs.copyFileSync(path.join(root,'artifacts',name),path.join(root,'dist',name));
 console.log('Built website and browser simulator in dist/');

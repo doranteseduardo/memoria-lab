@@ -1,8 +1,8 @@
-# Memoria Lab
+# Memoria virtual: Electron, Rust y Eskiu
 
-Tres apps para una clase de memoria virtual: Electron, Rust y Eskiu. Las tres simulan paginación y permiten reservar, escribir y liberar una región de memoria real.
+Compara el consumo de tres apps y observa cómo cambia la memoria al reservarla, escribirla y liberarla. También puedes resolver trazas de paginación con FIFO, LRU, Óptimo y Reloj.
 
-El ejercicio compara el costo de un stack web con el de una interfaz nativa. Rust y Eskiu usan los mismos controles AppKit. Electron incluye Chromium, Node y V8. La web reúne los resultados, el simulador y el resumen de la clase.
+Rust y Eskiu usan los mismos controles nativos de macOS. Electron incluye Chromium, Node y V8. La comparación te permite distinguir el costo de esa arquitectura del lenguaje utilizado. En la [web del ejercicio](https://memoria-lab-ssyso.doranteseduardo.chatgpt.site) puedes consultar los resultados y usar el simulador.
 
 ## Ejecutar
 
@@ -35,25 +35,25 @@ Si la instalación de npm omite los scripts y falta el binario de Electron:
 node node_modules/electron/install.js
 ```
 
-## Qué mostrar en clase
+## Prueba la memoria real
 
-1. Abre una versión y observa su consumo en reposo.
-2. En “Memoria real”, reserva 64 MiB. Compara reserva y residencia.
-3. Escribe 25 % y después 100 %. Se toca un byte por página del SO.
-4. Libera la región. Repite en las otras versiones.
-5. En el simulador, carga Belady y compara FIFO con tres y cuatro marcos.
+1. Abre una versión y anota su consumo en reposo.
+2. En “Memoria real”, reserva 64 MiB. Predice la residencia antes de medirla.
+3. Escribe el 25 % y después el 100 %. Anota la residencia en cada paso.
+4. Libera la región y explica qué cambió.
+5. Repite en las otras versiones. Para comparar su consumo total, usa el benchmark: también cuenta los auxiliares de Electron.
 
 El experimento limita cada reserva a 256 MiB. El archivo mapeado es temporal, disperso y privado. Al escribir usa copy-on-write.
 
 ## Medir las tres versiones
 
-Cierra las copias del laboratorio que hayas abierto. El script lanza cada bundle por separado y toma cinco muestras de RSS por etapa. Repite tres veces con orden rotativo.
+Cierra las copias del laboratorio que hayas abierto. El script lanza cada bundle por separado y toma cinco muestras de RSS por etapa. Repite seis veces con orden rotativo.
 
 ```sh
-python3 scripts/benchmark.py --runs 3
+python3 scripts/benchmark.py --runs 6
 ```
 
-El [diagnóstico del foco de AppKit](docs/CAUSA_MEMORIA.md) explica una causa de la variación entre lanzamientos.
+Rust y Eskiu arrancan sin enfocar el campo de texto y usan `NSFocusRingTypeNone` para evitar los buffers del halo. Conservan el cursor y la selección. El [diagnóstico](docs/CAUSA_MEMORIA.md) recoge la prueba controlada.
 
 Los resultados y los PIDs quedan en [artifacts/benchmark.json](artifacts/benchmark.json). La suma de RSS puede contar páginas compartidas más de una vez. El tamaño en disco de las apps nativas excluye AppKit y las bibliotecas del sistema.
 
@@ -90,8 +90,8 @@ Los controles AppKit están escritos en Objective-C y se enlazan a ambos motores
 
 Esta prueba sirve para hablar del peso de la arquitectura elegida. El consumo de una app también depende de sus datos, dependencias y trabajo. [METODOLOGIA.md](docs/METODOLOGIA.md) describe el alcance.
 
-## Material de la clase
+## Resuelve las trazas
 
-[CLASE.md](docs/CLASE.md) contiene el resumen y una corrección del PDF: para `1, 2, 3, 1, 4, 2, 5` con tres marcos, FIFO da **5** fallos y LRU **6**. La tabla de la página 2 los intercambia.
+[CLASE.md](docs/CLASE.md) contiene los conceptos y los ejercicios. Ten en cuenta la corrección del material: para `1, 2, 3, 1, 4, 2, 5` con tres marcos, FIFO da **5** fallos y LRU **6**. La tabla de la página 2 los intercambia.
 
-El caso reciente de Discord está documentado en su [anuncio de Project Phoenix](https://www.youtube.com/watch?v=zgdPbgWaobQ), publicado el 10 de noviembre de 2026. Habla de una reconstrucción del cliente hacia pruebas. El laboratorio tiene sus propias mediciones.
+Puedes consultar el caso reciente de Discord en su [anuncio de Project Phoenix](https://www.youtube.com/watch?v=zgdPbgWaobQ), publicado el 10 de noviembre de 2026. Habla de una reconstrucción del cliente hacia pruebas. El laboratorio tiene sus propias mediciones.

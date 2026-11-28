@@ -4,7 +4,7 @@ El dibujo del borde de foco de AppKit reproduce un salto de memoria mayor que la
 
 ## Prueba controlada
 
-Se compilaron copias separadas en `build/memory-probe`. Las apps entregadas y `artifacts/benchmark.json` se conservaron. Se midió antes de ejecutar las comprobaciones de Belady, con la interfaz ya abierta.
+Se compilaron copias separadas en `build/memory-probe`. Durante el diagnóstico se conservaron las apps y los datos originales. Tras aplicar el ajuste, la primera medición quedó en `artifacts/benchmark-original.json`. Se midió antes de ejecutar las comprobaciones de Belady, con la interfaz ya abierta.
 
 | Versión | Borde de foco normal, RSS MiB | Borde desactivado, RSS MiB |
 | --- | --- | --- |
@@ -57,6 +57,6 @@ El script crea y firma copias de diagnóstico. `--no-focus-ring` aplica `NSFocus
 
 La captura con MallocStackLogging se usó para localizar llamadas. Esa instrumentación añade consumo y queda fuera de la comparación numérica. Los extractos están en `artifacts/memory-investigation/focus-ring-stacks.txt` y los eventos de cada región en los archivos `eskiu-large-empty-*-history.txt`.
 
-Para una siguiente medición conviene fijar el foco de ambas interfaces, recoger más lanzamientos y mostrar los rangos junto a las medianas. La prueba de ahora explica una causa del salto; no sustituye los datos originales.
+El ajuste se aplicó después a las dos apps nativas: halo desactivado y campo sin foco al arrancar. La nueva medición usa seis lanzamientos por versión y muestra los rangos junto a las medianas. Los datos originales se conservan por separado.
 
 Referencia: [Apple, análisis de memoria](https://developer.apple.com/videos/play/wwdc2022/10106/). Distingue RSS, footprint y regiones del asignador.
