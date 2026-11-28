@@ -4,6 +4,8 @@ Compara el consumo de tres apps y observa cómo cambia la memoria al reservarla,
 
 Rust y Eskiu usan los mismos controles nativos de macOS. Electron incluye Chromium, Node y V8. La comparación te permite distinguir el costo de esa arquitectura del lenguaje utilizado. En la [web del ejercicio](https://memoria-lab-ssyso.doranteseduardo.chatgpt.site) puedes consultar los resultados y usar el simulador.
 
+[Descarga la guía en PDF](output/pdf/Memoria_virtual_Electron_Rust_Eskiu.pdf).
+
 ## Ejecutar
 
 Requisitos: macOS, Xcode Command Line Tools, Node 24, Cargo y Eskiu 0.17. Las versiones usadas quedan en [VALIDACION.md](docs/VALIDACION.md).
