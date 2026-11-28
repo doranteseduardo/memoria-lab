@@ -1,0 +1,10 @@
+import fs from 'node:fs';import path from 'node:path';
+const root=path.resolve(import.meta.dirname,'..');
+fs.cpSync(path.join(root,'web/dist'),path.join(root,'dist'),{recursive:true});
+const lab=path.join(root,'dist/lab');fs.mkdirSync(lab,{recursive:true});
+for(const f of ['index.html','style.css'])fs.copyFileSync(path.join(root,'shared/frontend',f),path.join(lab,f));
+const sim=fs.readFileSync(path.join(root,'shared/simulator.mjs'),'utf8').replaceAll('export ','');
+const app=fs.readFileSync(path.join(root,'shared/frontend/app.mjs'),'utf8').split('\n').slice(1).join('\n');
+fs.writeFileSync(path.join(lab,'app.js'),sim+'\n'+app);
+fs.copyFileSync(path.join(root,'artifacts/benchmark.json'),path.join(root,'dist/benchmark.json'));
+console.log('Built website and browser simulator in dist/');

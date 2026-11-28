@@ -1,0 +1,9 @@
+node_modules/
+apps/rust/target/
+build/
+__pycache__/
+.DS_Store
+*.tar.gz
+.openai/.site-workflow-state.json
+
+/dist/

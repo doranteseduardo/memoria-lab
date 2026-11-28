@@ -1,0 +1,11 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {simulate,presets,parseTrace} from '../shared/simulator.mjs';
+const faults=(r,c,p)=>simulate(r,c,p).at(-1).faults;
+test('traza de clase: FIFO 5, LRU 6, óptimo 5 (errata del PDF)',()=>{for(const [p,n] of [['fifo',5],['lru',6],['optimal',5]])assert.equal(faults(presets.clase,3,p),n);});
+test('Belady y LRU: números del PDF',()=>{assert.equal(faults(presets.belady,3,'fifo'),9);assert.equal(faults(presets.belady,4,'fifo'),10);assert.equal(faults(presets.belady,3,'lru'),10);assert.equal(faults(presets.belady,4,'lru'),8);});
+test('LRU actualiza el uso en aciertos',()=>{const rows=simulate([1,2,3,1,4],3,'lru');assert.equal(rows.at(-1).victim,2);});
+test('fallo TLB con página residente e invalidación',()=>{const rows=simulate([1,2,3,1,4],3,'fifo');assert.equal(rows[3].hit,true);assert.equal(rows[3].tlbHit,false);assert(!rows[4].tlb.includes(1));});
+test('Reloj da segunda oportunidad y conserva manecilla al acertar',()=>{const rows=simulate([1,2,3,1,4],3,'clock');assert.equal(rows[3].hand,0);assert.equal(rows[4].victim,1);assert.deepEqual(rows[4].bits,[1,0,0]);});
+test('localidad y conjunto activo excesivo',()=>{assert(faults(presets.thrashing,3,'lru')>faults(presets.thrashing,6,'lru'));assert.equal(simulate(presets.clase,3,'fifo').at(-1).workingSet,5);});
+test('validación y configuración sin TLB',()=>{for(const s of ['', '-1','1.2','a','256','1,,2'])assert.throws(()=>parseTrace(s));assert.deepEqual(parseTrace('0, 1 2'),[0,1,2]);assert(simulate([1,1],1,'fifo',0).every(r=>!r.tlbHit));assert.throws(()=>simulate([1],0));});
+test('óptimo no supera fallos de otras políticas; TLB solo contiene residentes',()=>{let seed=42;for(let k=0;k<80;k++){const refs=Array.from({length:50},()=>{seed=(seed*1664525+1013904223)>>>0;return seed%9;});for(const n of [1,3,4,8])for(const p of ['fifo','lru','clock']){const rows=simulate(refs,n,p);assert(faults(refs,n,'optimal')<=rows.at(-1).faults);for(const r of rows)for(const page of r.tlb)assert(r.frames.includes(page));}}});

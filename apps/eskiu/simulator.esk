@@ -1,0 +1,103 @@
+// FIFO, LRU, Optimal and Clock. Fixed classroom bounds keep the state visible.
+import <string>;
+import <mem>;
+String result;
+
+export string lab_simulate(*int refs, int count, int capacity, int policy, int steps) {
+    String_clear(&result);
+    if (count < 1 || count > 256 || capacity < 1 || capacity > 8 || policy < 0 || policy > 3) {
+        return "{\"error\":\"Configuración inválida\"}";
+    }
+    for (i in 0..count) {
+        if (refs[i] < 0 || refs[i] > 255) { return "{\"error\":\"Página inválida\"}"; }
+    }
+    int[8] frames;
+    int[8] loaded;
+    int[8] used;
+    int[8] bits;
+    for (j in 0..capacity) { frames[j] = -1; loaded[j] = -1; used[j] = -1; bits[j] = 0; }
+    int[2] tlb;
+    int tlb_count = 0;
+    int hand = 0;
+    int faults = 0;
+    int misses = 0;
+    String_append(&result, "{\"rows\":[");
+    int limit = steps;
+    if (limit > count) { limit = count; }
+    for (i in 0..limit) {
+        int page = refs[i];
+        bool tlb_hit = false;
+        for (j in 0..tlb_count) { if (tlb[j] == page) { tlb_hit = true; } }
+        if (!tlb_hit) { misses = misses + 1; }
+        int slot = -1;
+        for (j in 0..capacity) { if (frames[j] == page) { slot = j; } }
+        bool hit = slot >= 0;
+        int victim = -1;
+        if (!hit) {
+            faults = faults + 1;
+            for (j in 0..capacity) { if (frames[j] == -1 && slot == -1) { slot = j; } }
+            if (slot == -1) {
+                slot = 0;
+                if (policy == 3) {
+                    while (bits[hand] == 1) { bits[hand] = 0; hand = (hand + 1) % capacity; }
+                    slot = hand;
+                } else if (policy == 2) {
+                    int farthest = -1;
+                    for (j in 0..capacity) {
+                        int next = count + 1;
+                        int k = i + 1;
+                        while (k < count) {
+                            if (refs[k] == frames[j]) { next = k; break; }
+                            k = k + 1;
+                        }
+                        if (next > farthest) { farthest = next; slot = j; }
+                    }
+                } else {
+                    for (j in 1..capacity) {
+                        if (policy == 0 && loaded[j] < loaded[slot]) { slot = j; }
+                        if (policy == 1 && used[j] < used[slot]) { slot = j; }
+                    }
+                }
+                victim = frames[slot];
+            }
+            frames[slot] = page;
+            loaded[slot] = i;
+            if (policy == 3) { hand = (slot + 1) % capacity; }
+        }
+        used[slot] = i;
+        bits[slot] = 1;
+        int remaining = 0;
+        for (j in 0..tlb_count) {
+            if (tlb[j] != page && tlb[j] != victim) { tlb[remaining] = tlb[j]; remaining = remaining + 1; }
+        }
+        if (remaining == 2) { tlb[0] = tlb[1]; remaining = 1; }
+        tlb[remaining] = page;
+        tlb_count = remaining + 1;
+        int start = i - 4;
+        if (start < 0) { start = 0; }
+        int working = 0;
+        int k = start;
+        while (k <= i) {
+            bool seen = false;
+            int m = start;
+            while (m < k) { if (refs[m] == refs[k]) { seen = true; } m = m + 1; }
+            if (!seen) { working = working + 1; }
+            k = k + 1;
+        }
+        if (i > 0) { String_append(&result, ","); }
+        String_appendf(&result, "{\"page\":%d,\"hit\":%s,\"victim\":", page, hit ? "true" : "false");
+        if (victim < 0) { String_append(&result, "null"); } else { String_appendf(&result, "%d", victim); }
+        String_append(&result, ",\"frames\":[");
+        for (j in 0..capacity) {
+            if (j > 0) { String_append(&result, ","); }
+            if (frames[j] < 0) { String_append(&result, "null"); } else { String_appendf(&result, "%d", frames[j]); }
+        }
+        String_append(&result, "],\"bits\":[");
+        for (j in 0..capacity) { if (j > 0) { String_append(&result, ","); } String_appendf(&result, "%d", bits[j]); }
+        String_appendf(&result, "],\"hand\":%d,\"tlb\":[", hand);
+        for (j in 0..tlb_count) { if (j > 0) { String_append(&result, ","); } String_appendf(&result, "%d", tlb[j]); }
+        String_appendf(&result, "],\"tlbHit\":%s,\"faults\":%d,\"tlbMisses\":%d,\"workingSet\":%d}", tlb_hit ? "true" : "false", faults, misses, working);
+    }
+    String_append(&result, "]}");
+    return result.data;
+}

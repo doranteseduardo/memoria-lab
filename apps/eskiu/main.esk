@@ -1,0 +1,61 @@
+// Explicit memory and native AppKit controls. No HTML, JavaScript or WebView.
+import "simulator.esk";
+import <io>;
+import <c/stdlib>;
+import <mem>;
+import <sysheap>;
+import <c/string>;
+extern int lab_run(string path, string title);
+extern *void lab_file_map(int64 length);
+extern string lab_stats(*void base, int64 length, int64 touched);
+extern int getpagesize();
+
+*uint8 base;
+int64 length;
+int64 touched;
+
+export string lab_dispatch(string command, int mib, int percent) {
+    if (strcmp(command, "reserve") == 0 || strcmp(command, "file") == 0) {
+        if (mib < 1 || mib > 256) { return "{\"error\":\"Usa de 1 a 256 MiB.\"}"; }
+        if (base != null) { return "{\"error\":\"Libera la región antes de reservar otra.\"}"; }
+        int64 n = (int64)mib * 1024 * 1024;
+        *uint8 p;
+        if (strcmp(command, "file") == 0) { p = (*uint8)lab_file_map(n); }
+        else { p = sys_pages(n); }
+        if (p == null || (int64)p == -1) { return "{\"error\":\"mmap falló\"}"; }
+        base = p;
+        length = n;
+        touched = 0;
+    } else if (strcmp(command, "touch") == 0) {
+        if (base == null) { return "{\"error\":\"Reserva memoria primero.\"}"; }
+        if (percent < 1 || percent > 100) { return "{\"error\":\"Porcentaje inválido.\"}"; }
+        int64 page = getpagesize();
+        int64 target = length * (int64)percent / 100 / page * page;
+        int64 i = 0;
+        while (i < target) {
+            base[i] = (uint8)(i / page % 251 + 1);
+            i = i + page;
+        }
+        if (target > touched) { touched = target; }
+    } else if (strcmp(command, "release") == 0) {
+        if (base != null && munmap((*void)base, length) != 0) { return "{\"error\":\"munmap falló\"}"; }
+        base = null;
+        length = 0;
+        touched = 0;
+    } else if (strcmp(command, "snapshot") != 0) {
+        return "{\"error\":\"Comando desconocido.\"}";
+    }
+    return lab_stats((*void)base, length, touched);
+}
+
+int main(int argc, string* argv) {
+    if (argc >= 6 && strcmp(argv[1], "--simulate") == 0) {
+        int[256] refs;
+        if (argc > 261) { return 2; }
+        for (i in 5..argc) { refs[i - 5] = atoi(argv[i]); }
+        printf("%s\n", lab_simulate(&refs[0], argc - 5, atoi(argv[3]), atoi(argv[2]), atoi(argv[4])));
+        return 0;
+    }
+    if (argc != 2) { printf("Uso: memoria-lab-eskiu /ruta/absoluta/resources\n"); return 2; }
+    return lab_run(argv[1], "Memoria Lab / Eskiu");
+}

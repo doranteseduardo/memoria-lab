@@ -1,0 +1,13 @@
+[package]
+name = "memoria-lab-rust"
+version = "1.0.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+libc = "0.2"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1

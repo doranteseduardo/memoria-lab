@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'"><title>Memoria Lab</title><link rel="stylesheet" href="style.css"></head>
+<body>
+
+<main>
+
+<nav aria-label="Experimentos"><button id="simTab" class="selected">Paginación</button><button id="realTab">Memoria real</button></nav>
+<section id="simPanel">
+<div class="controls"><label>Escenario<select id="preset"><option value="clase">Ejercicio de clase</option><option value="belady">Anomalía de Belady</option><option value="localidad">Localidad de referencia</option><option value="thrashing">Conjunto de trabajo excesivo</option></select></label><label>Política<select id="policy"><option value="fifo">FIFO</option><option value="lru">LRU</option><option value="optimal">Óptimo</option><option value="clock">Reloj</option></select></label><label>Marcos físicos<select id="capacity"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><label>Entradas TLB<select id="tlbCapacity"><option selected>2</option></select></label></div>
+<label class="traceLabel">Cadena de referencias<input id="trace" value="1, 2, 3, 1, 4, 2, 5" maxlength="1024"></label>
+<div class="actions"><button class="primary" id="step">Siguiente acceso</button><button id="play">Reproducir</button><button id="reset">Reiniciar</button><button id="download">Exportar CSV</button><span id="progress">0 / 7 accesos</span></div>
+<div class="stats"><article><span>Fallos de página</span><strong id="faults">0</strong></article><article><span>Aciertos en RAM</span><strong id="hits">0</strong></article><article><span>Fallos de TLB</span><strong id="tlbMisses">0</strong></article><article><span>Conjunto de trabajo / Δ=5</span><strong id="workingSet">0</strong></article></div>
+<div class="memory-grid"><section class="surface"><h2>Espacio virtual <small>Páginas referenciadas</small></h2><div id="pages" class="tiles"></div><p>Una página puede existir en el espacio virtual sin estar residente.</p></section><section class="surface"><h2>Memoria física <small>Marcos del modelo</small></h2><div id="frames" class="tiles"></div><p id="explanation" aria-live="polite">Avanza un acceso para ver la traducción y el reemplazo.</p></section></div>
+<div class="surface"><h2>Traducciones en TLB <small>LRU / independiente de la política de páginas</small></h2><div id="tlb" class="tiles"></div><p id="tlbExplanation">Un fallo de TLB no implica un fallo de página. Se invalidan traducciones al desalojar páginas.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Acceso</th><th>Página</th><th>TLB</th><th>RAM</th><th>Sale</th><th>Marcos tras el acceso</th></tr></thead><tbody id="history"></tbody></table></div>
+<p class="note">Modelo de paginación. Reloj pone el bit en 1 en cada acceso y avanza la manecilla después de insertar.</p>
+</section>
+<section id="realPanel" hidden>
+<div class="surface"><h2>Reserva y escritura de memoria</h2><p>Reserva una región con <code>mmap</code>, escribe un byte por página y observa cuántas páginas de esa región aparecen residentes. El tamaño de página se consulta al sistema.</p>
+<div class="controls"><label>Tamaño de región<select id="mib"><option>16</option><option selected>64</option><option>128</option><option>256</option></select>MiB</label><button class="primary" id="reserve">Reservar anónima</button><button id="file">Mapear archivo privado</button><button id="touch25">Escribir 25 %</button><button id="touch100">Escribir 100 %</button><button id="release">Liberar</button><button id="snapshot">Medir</button></div>
+<p id="realStatus" role="status">Consulta inicial pendiente.</p></div>
+<div class="stats"><article><span>Región reservada</span><strong id="reserved">-</strong></article><article><span>Rango tocado</span><strong id="touched">-</strong></article><article><span>Región residente / mincore</span><strong id="residentRegion">-</strong></article><article><span>RSS del proceso principal</span><strong id="rssMain">-</strong></article></div>
+<div class="table-wrap"><table><thead><tr><th>Etapa</th><th>Reservado MiB</th><th>Residente MiB</th><th>RSS principal MiB</th><th>Fallos acumulados</th><th>Page-ins acumulados</th></tr></thead><tbody id="measurements"></tbody></table></div>
+<p class="note">RSS muestra el proceso principal. El benchmark suma también los auxiliares. El tamaño virtual incluye las reservas del runtime. Los fallos y page-ins se cuentan desde el inicio del proceso. <code>mincore</code> consulta la residencia en ese momento.</p>
+<p class="note">El archivo temporal usa un mapeo privado y copy-on-write. Sirve para observar residencia, no para medir velocidad de disco. Liberar devuelve la región con <code>munmap</code>.</p>
+</section>
+<p id="error" role="alert"></p>
+
+</main><script defer src="app.js"></script></body></html>
