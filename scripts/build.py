@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Build all macOS/arm64 (or host arch) desktop apps from the same frontend."""
-import pathlib, subprocess, shutil, json, urllib.request, tarfile, sys
+"""Build the three macOS apps."""
+import pathlib, subprocess, shutil, urllib.request, tarfile, fcntl
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 BUILD=ROOT/'build'
 def run(*args,cwd=ROOT): subprocess.run(args,cwd=cwd,check=True)
@@ -16,6 +16,9 @@ def bundle(name,exe):
     run('codesign','--force','--deep','--sign','-',str(app))
     return app
 BUILD.mkdir(exist_ok=True)
+lock=open(BUILD/"benchmark.lock", "w")
+try: fcntl.flock(lock, fcntl.LOCK_EX|fcntl.LOCK_NB)
+except BlockingIOError: raise SystemExit("Espera a que termine la medición antes de compilar.")
 shutil.copytree(ROOT/'shared/frontend',BUILD/'frontend',dirs_exist_ok=True)
 shutil.copy2(ROOT/'shared/simulator.mjs',BUILD/'frontend/simulator.mjs')
 sim=(ROOT/'shared/simulator.mjs').read_text().replace('export ', '')

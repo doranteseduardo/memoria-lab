@@ -1,0 +1,3905 @@
+{
+  "createdAt": "2026-11-28T05:33:00.951629+00:00",
+  "machine": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "arch": "arm64",
+    "ramBytes": 25769803776,
+    "cpu": "Apple M4 Pro"
+  },
+  "method": "Sequential packaged apps, 64 MiB mmap, 5 ps RSS samples per stage, 150 ms apart; 2.5 s dwell. Descendants plus helpers whose command contains the exact bundle path. Sum RSS double-counts shared pages. Warm starts, not cold-launch timing.",
+  "runs": [
+    {
+      "stage": "idle",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167329792,
+        "virtualMain": 2051084206080,
+        "faults": 12427,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 6.490223791002791,
+      "rssGroupMiBSamples": [
+        395.890625,
+        395.875,
+        395.875,
+        395.875,
+        395.875
+      ],
+      "rssGroupMiBMedian": 395.875,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 163504,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 80416,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 113760,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167477248,
+        "virtualMain": 2051146153984,
+        "faults": 12476,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 9.125173791002453,
+      "rssGroupMiBSamples": [
+        405.5625,
+        405.34375,
+        405.328125,
+        405.328125,
+        405.328125
+      ],
+      "rssGroupMiBMedian": 405.328125,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 163600,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 86480,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 117264,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "rssMain": 184320000,
+        "virtualMain": 2051146153984,
+        "faults": 13507,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 11.630382041003031,
+      "rssGroupMiBSamples": [
+        420.59375,
+        420.390625,
+        420.375,
+        420.375,
+        420.375
+      ],
+      "rssGroupMiBMedian": 420.375,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 180000,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 85808,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 116944,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 234635264,
+        "virtualMain": 2051145580544,
+        "faults": 16583,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 14.160317500001838,
+      "rssGroupMiBSamples": [
+        469.65625,
+        469.453125,
+        469.4375,
+        469.4375,
+        469.4375
+      ],
+      "rssGroupMiBMedian": 469.4375,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 229168,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 86240,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 117584,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167591936,
+        "virtualMain": 2051078471680,
+        "faults": 16703,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 16.651550708000286,
+      "rssGroupMiBSamples": [
+        406.5625,
+        406.265625,
+        406.328125,
+        406.34375,
+        406.375
+      ],
+      "rssGroupMiBMedian": 406.34375,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 163696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 86304,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 118416,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167804928,
+        "virtualMain": 2051145580544,
+        "faults": 16916,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 19.159973916001036,
+      "rssGroupMiBSamples": [
+        406.296875,
+        406.15625,
+        406.25,
+        407.09375,
+        407.265625
+      ],
+      "rssGroupMiBMedian": 406.296875,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 164752,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 85952,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 118624,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 235831296,
+        "virtualMain": 2051145842688,
+        "faults": 24886,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 21.687303916001838,
+      "rssGroupMiBSamples": [
+        472.625,
+        472.453125,
+        472.4375,
+        472.4375,
+        472.4375
+      ],
+      "rssGroupMiBMedian": 472.4375,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 230304,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 86304,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 119456,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 169197568,
+        "virtualMain": 2051083894784,
+        "faults": 24976,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 24.2073973330007,
+      "rssGroupMiBSamples": [
+        410.140625,
+        409.96875,
+        409.953125,
+        409.953125,
+        409.953125
+      ],
+      "rssGroupMiBMedian": 409.953125,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 165248,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 86688,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47744,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 120112,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pid": 27587,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 169213952,
+        "virtualMain": 2051083894784,
+        "faults": 24980,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 1,
+      "elapsedSeconds": 26.7090121250003,
+      "rssGroupMiBSamples": [
+        405.46875,
+        405.46875,
+        405.46875,
+        405.265625,
+        405.078125
+      ],
+      "rssGroupMiBMedian": 405.46875,
+      "processes": [
+        {
+          "pid": 27587,
+          "ppid": 27581,
+          "rssKiB": 165056,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 27707,
+          "ppid": 27587,
+          "rssKiB": 82000,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=31"
+        },
+        {
+          "pid": 27708,
+          "ppid": 27587,
+          "rssKiB": 47744,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=31"
+        },
+        {
+          "pid": 27726,
+          "ppid": 27587,
+          "rssKiB": 120000,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24670593896 --shared-files --field-trial-handle=1718379636,r,9378318404623416618,16811655014284332105,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,1161554500066493462,722594804554629267,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11259,
+        "pageins": 0,
+        "virtualMain": 500980858880,
+        "rssMain": 130269184,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 3.8473993749976216,
+      "rssGroupMiBSamples": [
+        124.296875,
+        124.296875,
+        124.296875,
+        124.296875,
+        124.296875
+      ],
+      "rssGroupMiBMedian": 124.296875,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 127280,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11272,
+        "pageins": 0,
+        "virtualMain": 501042397184,
+        "rssMain": 128630784,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 6.350312958998984,
+      "rssGroupMiBSamples": [
+        122.90625,
+        130.65625,
+        130.65625,
+        130.65625,
+        130.65625
+      ],
+      "rssGroupMiBMedian": 130.65625,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 133792,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 12987,
+        "pageins": 0,
+        "virtualMain": 501241774080,
+        "rssMain": 153780224,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 8.839222833998065,
+      "rssGroupMiBSamples": [
+        147.171875,
+        147.09375,
+        147.09375,
+        147.09375,
+        147.09375
+      ],
+      "rssGroupMiBMedian": 147.09375,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 150624,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 16145,
+        "pageins": 0,
+        "virtualMain": 501240971264,
+        "rssMain": 204406784,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 11.341689249999035,
+      "rssGroupMiBSamples": [
+        194.875,
+        195.1875,
+        195.1875,
+        195.1875,
+        195.1875
+      ],
+      "rssGroupMiBMedian": 195.1875,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 199872,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16245,
+        "pageins": 0,
+        "virtualMain": 501170651136,
+        "rssMain": 137707520,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 13.840451333999226,
+      "rssGroupMiBSamples": [
+        131.46875,
+        131.703125,
+        131.703125,
+        131.703125,
+        131.703125
+      ],
+      "rssGroupMiBMedian": 131.703125,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 134864,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16337,
+        "pageins": 0,
+        "virtualMain": 501237481472,
+        "rssMain": 138100736,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 16.346630916999857,
+      "rssGroupMiBSamples": [
+        131.84375,
+        132.0625,
+        132.0625,
+        132.0625,
+        132.0625
+      ],
+      "rssGroupMiBMedian": 132.0625,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 135232,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 20527,
+        "pageins": 4096,
+        "virtualMain": 501237137408,
+        "rssMain": 205586432,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 18.881076292000216,
+      "rssGroupMiBSamples": [
+        196.1875,
+        196.40625,
+        196.40625,
+        196.40625,
+        196.40625
+      ],
+      "rssGroupMiBMedian": 196.40625,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 201120,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20586,
+        "pageins": 4096,
+        "virtualMain": 501169389568,
+        "rssMain": 138838016,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 21.3421258749986,
+      "rssGroupMiBSamples": [
+        132.421875,
+        132.8125,
+        132.8125,
+        132.8125,
+        132.8125
+      ],
+      "rssGroupMiBMedian": 132.8125,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 136000,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20655,
+        "pageins": 4096,
+        "virtualMain": 501168914432,
+        "rssMain": 139149312,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28281
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 1,
+      "elapsedSeconds": 23.850176374999137,
+      "rssGroupMiBSamples": [
+        132.703125,
+        132.703125,
+        132.703125,
+        132.703125,
+        132.703125
+      ],
+      "rssGroupMiBMedian": 132.703125,
+      "processes": [
+        {
+          "pid": 28281,
+          "ppid": 27581,
+          "rssKiB": 135888,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11290,
+        "pageins": 1,
+        "virtualMain": 500976369664,
+        "rssMain": 130531328,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 3.8445252500023344,
+      "rssGroupMiBSamples": [
+        124.5625,
+        124.578125,
+        124.578125,
+        124.578125,
+        124.578125
+      ],
+      "rssGroupMiBMedian": 124.578125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 127568,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11306,
+        "pageins": 1,
+        "virtualMain": 501037891584,
+        "rssMain": 128909312,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 6.322420374999638,
+      "rssGroupMiBSamples": [
+        123.078125,
+        130.78125,
+        130.78125,
+        130.78125,
+        130.78125
+      ],
+      "rssGroupMiBMedian": 130.78125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 133920,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 13011,
+        "pageins": 1,
+        "virtualMain": 501237268480,
+        "rssMain": 153911296,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 8.854635125000641,
+      "rssGroupMiBSamples": [
+        147.296875,
+        147.203125,
+        147.203125,
+        147.203125,
+        147.203125
+      ],
+      "rssGroupMiBMedian": 147.203125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 150736,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 16173,
+        "pageins": 1,
+        "virtualMain": 501233598464,
+        "rssMain": 204390400,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 11.374997124999936,
+      "rssGroupMiBSamples": [
+        195.0625,
+        195.328125,
+        195.328125,
+        195.328125,
+        195.328125
+      ],
+      "rssGroupMiBMedian": 195.328125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 200016,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16269,
+        "pageins": 1,
+        "virtualMain": 501166718976,
+        "rssMain": 137854976,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 13.84976591600207,
+      "rssGroupMiBSamples": [
+        131.59375,
+        131.859375,
+        131.859375,
+        131.859375,
+        131.859375
+      ],
+      "rssGroupMiBMedian": 131.859375,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 135024,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16362,
+        "pageins": 1,
+        "virtualMain": 501233549312,
+        "rssMain": 138264576,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 16.337857582999277,
+      "rssGroupMiBSamples": [
+        131.984375,
+        132.203125,
+        132.203125,
+        132.203125,
+        132.203125
+      ],
+      "rssGroupMiBMedian": 132.203125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 135376,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 20551,
+        "pageins": 4097,
+        "virtualMain": 501232631808,
+        "rssMain": 205684736,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 18.849823374999687,
+      "rssGroupMiBSamples": [
+        196.296875,
+        196.484375,
+        196.484375,
+        196.484375,
+        196.484375
+      ],
+      "rssGroupMiBMedian": 196.484375,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 201200,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20609,
+        "pageins": 4097,
+        "virtualMain": 501164883968,
+        "rssMain": 138919936,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 21.329611625002144,
+      "rssGroupMiBSamples": [
+        132.484375,
+        132.828125,
+        132.828125,
+        132.828125,
+        132.828125
+      ],
+      "rssGroupMiBMedian": 132.828125,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 136016,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20674,
+        "pageins": 4097,
+        "virtualMain": 501164408832,
+        "rssMain": 139182080,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28336
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 1,
+      "elapsedSeconds": 23.83545891600079,
+      "rssGroupMiBSamples": [
+        132.734375,
+        132.734375,
+        132.734375,
+        132.734375,
+        132.734375
+      ],
+      "rssGroupMiBMedian": 132.734375,
+      "processes": [
+        {
+          "pid": 28336,
+          "ppid": 27581,
+          "rssKiB": 135920,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8120,
+        "pageins": 0,
+        "virtualMain": 500965883904,
+        "rssMain": 118161408,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 3.8402169159999175,
+      "rssGroupMiBSamples": [
+        112.765625,
+        112.765625,
+        112.765625,
+        112.765625,
+        112.765625
+      ],
+      "rssGroupMiBMedian": 112.765625,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 115472,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8136,
+        "pageins": 0,
+        "virtualMain": 501028372480,
+        "rssMain": 117489664,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 6.335250291002012,
+      "rssGroupMiBSamples": [
+        112.1875,
+        119.921875,
+        119.9375,
+        119.9375,
+        119.9375
+      ],
+      "rssGroupMiBMedian": 119.9375,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 122816,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 9848,
+        "pageins": 0,
+        "virtualMain": 501227175936,
+        "rssMain": 142540800,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 8.84549162500116,
+      "rssGroupMiBSamples": [
+        136.34375,
+        136.34375,
+        136.34375,
+        136.34375,
+        136.34375
+      ],
+      "rssGroupMiBMedian": 136.34375,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 139616,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 13004,
+        "pageins": 0,
+        "virtualMain": 501226356736,
+        "rssMain": 193150976,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 11.342179416002182,
+      "rssGroupMiBSamples": [
+        184.390625,
+        184.40625,
+        184.40625,
+        184.40625,
+        184.40625
+      ],
+      "rssGroupMiBMedian": 184.40625,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 188832,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13105,
+        "pageins": 0,
+        "virtualMain": 501156610048,
+        "rssMain": 126418944,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 13.827897291001136,
+      "rssGroupMiBSamples": [
+        120.671875,
+        120.90625,
+        120.90625,
+        120.90625,
+        120.90625
+      ],
+      "rssGroupMiBMedian": 120.90625,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 123808,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13196,
+        "pageins": 0,
+        "virtualMain": 501223440384,
+        "rssMain": 126779392,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 16.33263783300208,
+      "rssGroupMiBSamples": [
+        121.046875,
+        121.203125,
+        121.203125,
+        121.203125,
+        121.203125
+      ],
+      "rssGroupMiBMedian": 121.203125,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 124112,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 17391,
+        "pageins": 4096,
+        "virtualMain": 501222522880,
+        "rssMain": 194248704,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 18.849247333000676,
+      "rssGroupMiBSamples": [
+        185.328125,
+        185.53125,
+        185.53125,
+        185.53125,
+        185.53125
+      ],
+      "rssGroupMiBMedian": 185.53125,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 189984,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17446,
+        "pageins": 4096,
+        "virtualMain": 501154775040,
+        "rssMain": 127434752,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 21.343289000000368,
+      "rssGroupMiBSamples": [
+        121.53125,
+        121.859375,
+        121.859375,
+        121.859375,
+        121.859375
+      ],
+      "rssGroupMiBMedian": 121.859375,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 124784,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17510,
+        "pageins": 4096,
+        "virtualMain": 501154299904,
+        "rssMain": 127680512,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28586
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 2,
+      "elapsedSeconds": 23.832382583001163,
+      "rssGroupMiBSamples": [
+        121.765625,
+        121.765625,
+        121.765625,
+        121.765625,
+        121.765625
+      ],
+      "rssGroupMiBMedian": 121.765625,
+      "processes": [
+        {
+          "pid": 28586,
+          "ppid": 27581,
+          "rssKiB": 124688,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11380,
+        "pageins": 1,
+        "virtualMain": 500980596736,
+        "rssMain": 131973120,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 3.827717666998069,
+      "rssGroupMiBSamples": [
+        125.953125,
+        125.96875,
+        125.96875,
+        125.96875,
+        125.96875
+      ],
+      "rssGroupMiBMedian": 125.96875,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 128992,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 11399,
+        "pageins": 1,
+        "virtualMain": 501041545216,
+        "rssMain": 130318336,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 6.325375874999736,
+      "rssGroupMiBSamples": [
+        125.140625,
+        132.34375,
+        132.34375,
+        132.34375,
+        132.34375
+      ],
+      "rssGroupMiBMedian": 132.34375,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 135520,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 13124,
+        "pageins": 1,
+        "virtualMain": 501241495552,
+        "rssMain": 155566080,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 8.824968166998588,
+      "rssGroupMiBSamples": [
+        148.890625,
+        148.828125,
+        148.828125,
+        148.828125,
+        148.828125
+      ],
+      "rssGroupMiBMedian": 148.828125,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 152400,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 16285,
+        "pageins": 1,
+        "virtualMain": 501240119296,
+        "rssMain": 206209024,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 11.338745166998706,
+      "rssGroupMiBSamples": [
+        196.84375,
+        197.015625,
+        197.015625,
+        197.015625,
+        197.015625
+      ],
+      "rssGroupMiBMedian": 197.015625,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 201744,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16384,
+        "pageins": 1,
+        "virtualMain": 501170946048,
+        "rssMain": 139624448,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 13.832521083997563,
+      "rssGroupMiBSamples": [
+        133.28125,
+        133.53125,
+        133.53125,
+        133.53125,
+        133.53125
+      ],
+      "rssGroupMiBMedian": 133.53125,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 136736,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 16473,
+        "pageins": 1,
+        "virtualMain": 501237776384,
+        "rssMain": 140017664,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 16.327732749999996,
+      "rssGroupMiBSamples": [
+        133.6875,
+        133.828125,
+        133.828125,
+        133.828125,
+        133.828125
+      ],
+      "rssGroupMiBMedian": 133.828125,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 137040,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 20665,
+        "pageins": 4097,
+        "virtualMain": 501236858880,
+        "rssMain": 207454208,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 18.840326834000734,
+      "rssGroupMiBSamples": [
+        197.84375,
+        198.140625,
+        198.140625,
+        198.140625,
+        198.140625
+      ],
+      "rssGroupMiBMedian": 198.140625,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 202896,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20721,
+        "pageins": 4097,
+        "virtualMain": 501169111040,
+        "rssMain": 140656640,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 21.32560100000046,
+      "rssGroupMiBSamples": [
+        134.140625,
+        134.4375,
+        134.4375,
+        134.4375,
+        134.4375
+      ],
+      "rssGroupMiBMedian": 134.4375,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 137664,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 20783,
+        "pageins": 4097,
+        "virtualMain": 501169209344,
+        "rssMain": 140967936,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28639
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 2,
+      "elapsedSeconds": 23.82050945899755,
+      "rssGroupMiBSamples": [
+        134.4375,
+        134.4375,
+        134.390625,
+        134.390625,
+        134.390625
+      ],
+      "rssGroupMiBMedian": 134.390625,
+      "processes": [
+        {
+          "pid": 28639,
+          "ppid": 27581,
+          "rssKiB": 137616,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166395904,
+        "virtualMain": 2051076603904,
+        "faults": 11344,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 4.496971374999703,
+      "rssGroupMiBSamples": [
+        391.84375,
+        391.84375,
+        391.84375,
+        391.84375,
+        391.84375
+      ],
+      "rssGroupMiBMedian": 391.84375,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162592,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 79472,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47616,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 111568,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166510592,
+        "virtualMain": 2051137978368,
+        "faults": 11387,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 7.112131750000117,
+      "rssGroupMiBSamples": [
+        401.703125,
+        401.484375,
+        401.46875,
+        401.46875,
+        401.46875
+      ],
+      "rssGroupMiBMedian": 401.46875,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162656,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 85712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 115024,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "rssMain": 183353344,
+        "virtualMain": 2051137978368,
+        "faults": 12418,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 9.607580625000992,
+      "rssGroupMiBSamples": [
+        417.765625,
+        418.546875,
+        418.53125,
+        418.53125,
+        418.53125
+      ],
+      "rssGroupMiBMedian": 418.53125,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 179072,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 86016,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 115776,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 233684992,
+        "virtualMain": 2051137404928,
+        "faults": 15495,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 12.103059332999692,
+      "rssGroupMiBSamples": [
+        466.953125,
+        467.734375,
+        467.71875,
+        467.71875,
+        467.71875
+      ],
+      "rssGroupMiBMedian": 467.71875,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 228240,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 86512,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 116480,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166625280,
+        "virtualMain": 2051070296064,
+        "faults": 15501,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 14.632672957999603,
+      "rssGroupMiBSamples": [
+        403.03125,
+        402.84375,
+        402.828125,
+        402.828125,
+        402.828125
+      ],
+      "rssGroupMiBMedian": 402.828125,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162720,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 85952,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 116112,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166625280,
+        "virtualMain": 2051137404928,
+        "faults": 15504,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 17.132993167000677,
+      "rssGroupMiBSamples": [
+        403.109375,
+        403.90625,
+        403.890625,
+        403.890625,
+        403.890625
+      ],
+      "rssGroupMiBMedian": 403.890625,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162768,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 86400,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 116704,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 233783296,
+        "virtualMain": 2051137404928,
+        "faults": 19606,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 19.660607542002253,
+      "rssGroupMiBSamples": [
+        467.296875,
+        467.125,
+        467.109375,
+        467.109375,
+        467.109375
+      ],
+      "rssGroupMiBMedian": 467.109375,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 228304,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 85840,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 116464,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166674432,
+        "virtualMain": 2051070296064,
+        "faults": 19609,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 22.187477375002345,
+      "rssGroupMiBSamples": [
+        404.265625,
+        404.109375,
+        404.09375,
+        404.09375,
+        404.09375
+      ],
+      "rssGroupMiBMedian": 404.09375,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162800,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 86208,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 117072,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pid": 28694,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 166707200,
+        "virtualMain": 2051070296064,
+        "faults": 19614,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 2,
+      "elapsedSeconds": 24.698308292001457,
+      "rssGroupMiBSamples": [
+        399.609375,
+        399.609375,
+        399.546875,
+        399.359375,
+        399.359375
+      ],
+      "rssGroupMiBMedian": 399.546875,
+      "processes": [
+        {
+          "pid": 28694,
+          "ppid": 27581,
+          "rssKiB": 162800,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28695,
+          "ppid": 28694,
+          "rssKiB": 81520,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28696,
+          "ppid": 28694,
+          "rssKiB": 47712,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28697,
+          "ppid": 28694,
+          "rssKiB": 116912,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24796385953 --shared-files --field-trial-handle=1718379636,r,13605775176366404103,5033034279229091493,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,38386601362277439,3940369160305618459,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=52"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8133,
+        "pageins": 1,
+        "virtualMain": 500964950016,
+        "rssMain": 118079488,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 3.8267817919986555,
+      "rssGroupMiBSamples": [
+        112.71875,
+        112.71875,
+        112.71875,
+        112.71875,
+        112.71875
+      ],
+      "rssGroupMiBMedian": 112.71875,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 115424,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8152,
+        "pageins": 1,
+        "virtualMain": 501027438592,
+        "rssMain": 117473280,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 6.3145781669991266,
+      "rssGroupMiBSamples": [
+        112.203125,
+        120.046875,
+        120.046875,
+        120.046875,
+        120.046875
+      ],
+      "rssGroupMiBMedian": 120.046875,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 122928,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 9869,
+        "pageins": 1,
+        "virtualMain": 501226815488,
+        "rssMain": 142671872,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 8.834063791997323,
+      "rssGroupMiBSamples": [
+        136.515625,
+        136.421875,
+        136.421875,
+        136.421875,
+        136.421875
+      ],
+      "rssGroupMiBMedian": 136.421875,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 139696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 13026,
+        "pageins": 1,
+        "virtualMain": 501223718912,
+        "rssMain": 193134592,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 11.340556999999535,
+      "rssGroupMiBSamples": [
+        184.34375,
+        184.65625,
+        184.65625,
+        184.65625,
+        184.65625
+      ],
+      "rssGroupMiBMedian": 184.65625,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 189088,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13128,
+        "pageins": 1,
+        "virtualMain": 501156249600,
+        "rssMain": 126664704,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 13.822445458998118,
+      "rssGroupMiBSamples": [
+        120.9375,
+        121.15625,
+        121.15625,
+        121.15625,
+        121.15625
+      ],
+      "rssGroupMiBMedian": 121.15625,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 124064,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13220,
+        "pageins": 1,
+        "virtualMain": 501223079936,
+        "rssMain": 127041536,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 16.319689374999143,
+      "rssGroupMiBSamples": [
+        121.265625,
+        121.609375,
+        121.609375,
+        121.609375,
+        121.609375
+      ],
+      "rssGroupMiBMedian": 121.609375,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 124528,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 17418,
+        "pageins": 4097,
+        "virtualMain": 501222162432,
+        "rssMain": 194625536,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 18.80915345899848,
+      "rssGroupMiBSamples": [
+        185.609375,
+        185.9375,
+        185.9375,
+        185.9375,
+        185.5
+      ],
+      "rssGroupMiBMedian": 185.9375,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 189952,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17476,
+        "pageins": 4097,
+        "virtualMain": 501154414592,
+        "rssMain": 127188992,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 21.313488042000245,
+      "rssGroupMiBSamples": [
+        121.34375,
+        121.78125,
+        121.78125,
+        121.78125,
+        121.78125
+      ],
+      "rssGroupMiBMedian": 121.78125,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 124704,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17550,
+        "pageins": 4097,
+        "virtualMain": 501154496512,
+        "rssMain": 127696896,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28789
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Eskiu",
+      "repeat": 3,
+      "elapsedSeconds": 23.827480416999606,
+      "rssGroupMiBSamples": [
+        121.78125,
+        121.78125,
+        121.78125,
+        121.6875,
+        121.6875
+      ],
+      "rssGroupMiBMedian": 121.78125,
+      "processes": [
+        {
+          "pid": 28789,
+          "ppid": 27581,
+          "rssKiB": 124608,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Eskiu.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167526400,
+        "virtualMain": 2051084959744,
+        "faults": 13141,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 4.485373499999696,
+      "rssGroupMiBSamples": [
+        395.921875,
+        395.921875,
+        395.921875,
+        395.921875,
+        395.921875
+      ],
+      "rssGroupMiBMedian": 395.921875,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 80848,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47680,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 113200,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167837696,
+        "virtualMain": 2051152068608,
+        "faults": 13168,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 7.100411209001322,
+      "rssGroupMiBSamples": [
+        404.203125,
+        404.40625,
+        404.390625,
+        404.390625,
+        404.375
+      ],
+      "rssGroupMiBMedian": 404.390625,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163888,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 86192,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 116304,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "rssMain": 184287232,
+        "virtualMain": 2051146907648,
+        "faults": 14199,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 9.611891542001104,
+      "rssGroupMiBSamples": [
+        420.328125,
+        421.125,
+        421.109375,
+        421.109375,
+        421.109375
+      ],
+      "rssGroupMiBMedian": 421.109375,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 179968,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 86496,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 117056,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 234586112,
+        "virtualMain": 2051146334208,
+        "faults": 17275,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 12.114054834000854,
+      "rssGroupMiBSamples": [
+        468.4375,
+        468.234375,
+        468.21875,
+        468.21875,
+        468.21875
+      ],
+      "rssGroupMiBMedian": 468.21875,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 229120,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 85920,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 116720,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167510016,
+        "virtualMain": 2051079225344,
+        "faults": 17280,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 14.64215725000031,
+      "rssGroupMiBSamples": [
+        405.046875,
+        405.21875,
+        405.203125,
+        405.203125,
+        405.203125
+      ],
+      "rssGroupMiBMedian": 405.203125,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163584,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 86320,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 117328,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167510016,
+        "virtualMain": 2051146334208,
+        "faults": 17283,
+        "pageins": 220,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 17.143068417000904,
+      "rssGroupMiBSamples": [
+        404.53125,
+        404.34375,
+        404.328125,
+        404.328125,
+        404.328125
+      ],
+      "rssGroupMiBMedian": 404.328125,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163632,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 85776,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 116928,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "rssMain": 234668032,
+        "virtualMain": 2051146334208,
+        "faults": 21388,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 19.666357124999195,
+      "rssGroupMiBSamples": [
+        469.34375,
+        469.203125,
+        469.1875,
+        469.1875,
+        469.1875
+      ],
+      "rssGroupMiBMedian": 469.1875,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 229168,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 86128,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 117456,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167559168,
+        "virtualMain": 2051079225344,
+        "faults": 21391,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 22.17436170899964,
+      "rssGroupMiBSamples": [
+        405.375,
+        406.125,
+        406.109375,
+        406.109375,
+        406.109375
+      ],
+      "rssGroupMiBMedian": 406.109375,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163648,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 86464,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 118048,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pid": 28892,
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "rssMain": 167575552,
+        "virtualMain": 2051079225344,
+        "faults": 21395,
+        "pageins": 4316,
+        "metricsOk": true,
+        "residencyOk": true
+      },
+      "proof": {
+        "fifo3": 9,
+        "fifo4": 10,
+        "lru4": 8,
+        "pass": true,
+        "invalidRejected": 3
+      },
+      "engine": "Electron",
+      "repeat": 3,
+      "elapsedSeconds": 24.676440084000205,
+      "rssGroupMiBSamples": [
+        401.640625,
+        401.59375,
+        401.59375,
+        401.390625,
+        401.390625
+      ],
+      "rssGroupMiBMedian": 401.59375,
+      "processes": [
+        {
+          "pid": 28892,
+          "ppid": 27581,
+          "rssKiB": 163616,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/MacOS/Electron"
+        },
+        {
+          "pid": 28893,
+          "ppid": 28892,
+          "rssKiB": 81760,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=gpu-process --gpu-recent-crash-count=0 --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --gpu-preferences=WAAAAAAAAAAgAQAEAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAADAAAAAEAAAAAAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708988185955192 --seatbelt-client=22"
+        },
+        {
+          "pid": 28894,
+          "ppid": 28892,
+          "rssKiB": 47696,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper.app/Contents/MacOS/Electron Helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=en-GB --service-sandbox-type=network --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708989122997041 --seatbelt-client=22"
+        },
+        {
+          "pid": 28895,
+          "ppid": 28892,
+          "rssKiB": 117952,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Frameworks/Electron Helper (Renderer).app/Contents/MacOS/Electron Helper (Renderer) --type=renderer --user-data-dir=/Users/dorantes/Library/Application Support/memoria-lab-electron --app-path=/Users/dorantes/Desktop/memory-management/build/Memoria Lab Electron.app/Contents/Resources/app --enable-sandbox --allow-file-access-from-files --lang=en-GB --num-raster-threads=4 --enable-zero-copy --enable-gpu-memory-buffer-compositor-resources --enable-main-frame-before-activation --renderer-client-id=4 --launch-time-ticks=24847598537 --shared-files --field-trial-handle=1718379636,r,16051858978281935454,16698581090812034240,262144 --enable-features=PdfUseShowSaveFilePicker,ScreenCaptureKitPickerScreen,ScreenCaptureKitStreamPickerSonoma,ThrottleResizeIpc --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TimeoutHangingVideoCaptureStarts,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=1935764596,r,6296624242405658199,1764057898811577760,4 --trace-process-track-uuid=3190708990060038890 --seatbelt-client=54"
+        }
+      ]
+    },
+    {
+      "stage": "idle",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8190,
+        "pageins": 18,
+        "virtualMain": 500965097472,
+        "rssMain": 117997568,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 3.817458708999766,
+      "rssGroupMiBSamples": [
+        112.53125,
+        112.53125,
+        112.53125,
+        112.53125,
+        112.53125
+      ],
+      "rssGroupMiBMedian": 112.53125,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 115232,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "reserve",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 8197,
+        "pageins": 18,
+        "virtualMain": 501032206336,
+        "rssMain": 118079488,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 6.323940209000284,
+      "rssGroupMiBSamples": [
+        112.75,
+        120.296875,
+        120.296875,
+        120.296875,
+        120.296875
+      ],
+      "rssGroupMiBMedian": 120.296875,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 123184,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch25",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 16777216,
+        "residentRegion": 16777216,
+        "faults": 9884,
+        "pageins": 18,
+        "virtualMain": 501227651072,
+        "rssMain": 142917632,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 8.828395791999355,
+      "rssGroupMiBSamples": [
+        136.75,
+        136.703125,
+        136.703125,
+        136.703125,
+        136.703125
+      ],
+      "rssGroupMiBMedian": 136.703125,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 139984,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "touch100",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 13041,
+        "pageins": 18,
+        "virtualMain": 501225701376,
+        "rssMain": 193511424,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 11.331775792001281,
+      "rssGroupMiBSamples": [
+        185.1875,
+        184.75,
+        184.75,
+        184.75,
+        184.75
+      ],
+      "rssGroupMiBMedian": 184.75,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 189184,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "release",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13142,
+        "pageins": 18,
+        "virtualMain": 501156937728,
+        "rssMain": 126779392,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 13.816396666999935,
+      "rssGroupMiBSamples": [
+        120.90625,
+        121.140625,
+        121.140625,
+        121.140625,
+        121.140625
+      ],
+      "rssGroupMiBMedian": 121.140625,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 124048,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "file",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 13226,
+        "pageins": 18,
+        "virtualMain": 501223768064,
+        "rssMain": 127025152,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 16.340005375001056,
+      "rssGroupMiBSamples": [
+        121.15625,
+        121.4375,
+        121.453125,
+        121.453125,
+        121.453125
+      ],
+      "rssGroupMiBMedian": 121.453125,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 124368,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filetouch",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 67108864,
+        "touched": 67108864,
+        "residentRegion": 67108864,
+        "faults": 17416,
+        "pageins": 4114,
+        "virtualMain": 501222850560,
+        "rssMain": 194478080,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 18.832572209001228,
+      "rssGroupMiBSamples": [
+        185.59375,
+        185.828125,
+        185.828125,
+        185.828125,
+        185.828125
+      ],
+      "rssGroupMiBMedian": 185.828125,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 190288,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "filerelease",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17476,
+        "pageins": 4114,
+        "virtualMain": 501155102720,
+        "rssMain": 127746048,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 21.313990792001277,
+      "rssGroupMiBSamples": [
+        121.90625,
+        122.21875,
+        122.21875,
+        122.21875,
+        122.21875
+      ],
+      "rssGroupMiBMedian": 122.21875,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 125152,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    },
+    {
+      "stage": "done",
+      "metrics": {
+        "pageSize": 16384,
+        "reserved": 0,
+        "touched": 0,
+        "residentRegion": 0,
+        "faults": 17549,
+        "pageins": 4114,
+        "virtualMain": 501155201024,
+        "rssMain": 128155648,
+        "metricsOk": true,
+        "residencyOk": true,
+        "pid": 28954
+      },
+      "proof": {
+        "fifo4": 10,
+        "fifo3": 9,
+        "pass": 1,
+        "lru4": 8,
+        "invalidRejected": 3
+      },
+      "engine": "Rust",
+      "repeat": 3,
+      "elapsedSeconds": 23.831677000001946,
+      "rssGroupMiBSamples": [
+        122.21875,
+        122.21875,
+        122.21875,
+        122.125,
+        122.125
+      ],
+      "rssGroupMiBMedian": 122.21875,
+      "processes": [
+        {
+          "pid": 28954,
+          "ppid": 27581,
+          "rssKiB": 125056,
+          "command": "/Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/MacOS/engine /Users/dorantes/Desktop/memory-management/build/Memoria Lab Rust.app/Contents/Resources"
+        }
+      ]
+    }
+  ],
+  "sizesBytes": {
+    "Electron": 263286051,
+    "Rust": 390488,
+    "Eskiu": 145259
+  }
+}

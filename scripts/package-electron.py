@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
-import pathlib,shutil,json,plistlib,subprocess
+import pathlib,shutil,json,plistlib,subprocess,fcntl
 root=pathlib.Path(__file__).resolve().parents[1];dst=root/'build/Memoria Lab Electron.app'
+lock=open(root/'build/benchmark.lock','w')
+try:fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+except BlockingIOError:raise SystemExit('Espera a que termine la medición antes de empaquetar.')
 if dst.exists():shutil.rmtree(dst)
 shutil.copytree(root/'node_modules/electron/dist/Electron.app',dst,symlinks=True)
 app=dst/'Contents/Resources/app';app.mkdir(parents=True)
