@@ -88,10 +88,10 @@ Abre `http://127.0.0.1:4173`. La web ejecuta el simulador; la reserva de memoria
 
 Los controles AppKit están escritos en Objective-C y se enlazan a ambos motores mediante C ABI. Las dos apps nativas ejecutan su propio código de paginación, reserva, escritura y liberación. El módulo C de Electron permite medir el mismo patrón de `mmap` en vez de comparar un Buffer con una región nativa.
 
-Esta prueba sirve para hablar del peso de la arquitectura elegida. El consumo de una app también depende de sus datos, dependencias y trabajo. [METODOLOGIA.md](docs/METODOLOGIA.md) describe el alcance.
+Consulta [METODOLOGIA.md](docs/METODOLOGIA.md) para interpretar los resultados y repetir la medición.
 
 ## Resuelve las trazas
 
 [CLASE.md](docs/CLASE.md) contiene los conceptos y los ejercicios. Ten en cuenta la corrección del material: para `1, 2, 3, 1, 4, 2, 5` con tres marcos, FIFO da **5** fallos y LRU **6**. La tabla de la página 2 los intercambia.
 
-Puedes consultar el caso reciente de Discord en su [anuncio de Project Phoenix](https://www.youtube.com/watch?v=zgdPbgWaobQ), publicado el 10 de noviembre de 2026. Habla de una reconstrucción del cliente hacia pruebas. El laboratorio tiene sus propias mediciones.
+Puedes consultar el caso reciente de Discord en su [anuncio de Project Phoenix](https://www.youtube.com/watch?v=zgdPbgWaobQ), publicado el 10 de noviembre de 2026. Habla de una reconstrucción del cliente hacia pruebas.
