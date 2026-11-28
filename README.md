@@ -53,6 +53,8 @@ Cierra las copias del laboratorio que hayas abierto. El script lanza cada bundle
 python3 scripts/benchmark.py --runs 3
 ```
 
+El [diagnóstico del foco de AppKit](docs/CAUSA_MEMORIA.md) explica una causa de la variación entre lanzamientos.
+
 Los resultados y los PIDs quedan en [artifacts/benchmark.json](artifacts/benchmark.json). La suma de RSS puede contar páginas compartidas más de una vez. El tamaño en disco de las apps nativas excluye AppKit y las bibliotecas del sistema.
 
 El benchmark recorre la interfaz y comprueba los resultados de Belady, los límites de entrada y el ciclo de la región. Las pruebas de los motores comparan el estado completo de cada acceso:

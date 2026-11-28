@@ -1,0 +1,110 @@
+[
+  {
+    "stage": "idle",
+    "metrics": {
+      "pageSize": 16384,
+      "reserved": 0,
+      "touched": 0,
+      "residentRegion": 0,
+      "faults": 11524,
+      "pageins": 23,
+      "virtualMain": 500984643584,
+      "rssMain": 130121728,
+      "metricsOk": true,
+      "residencyOk": true,
+      "pid": 29867
+    },
+    "proof": {
+      "fifo4": 10,
+      "fifo3": 9,
+      "pass": 1,
+      "lru4": 8,
+      "invalidRejected": 3
+    },
+    "engine": "Rust",
+    "pid": 29867,
+    "vmmapExit": 0,
+    "footprintExit": 0
+  },
+  {
+    "stage": "idle",
+    "metrics": {
+      "pageSize": 16384,
+      "reserved": 0,
+      "touched": 0,
+      "residentRegion": 0,
+      "faults": 11725,
+      "pageins": 9,
+      "virtualMain": 500979630080,
+      "rssMain": 133152768,
+      "metricsOk": true,
+      "residencyOk": true,
+      "pid": 29882
+    },
+    "proof": {
+      "fifo4": 10,
+      "fifo3": 9,
+      "pass": 1,
+      "lru4": 8,
+      "invalidRejected": 3
+    },
+    "engine": "Eskiu",
+    "pid": 29882,
+    "vmmapExit": 0,
+    "footprintExit": 0
+  },
+  {
+    "stage": "idle",
+    "metrics": {
+      "pageSize": 16384,
+      "reserved": 0,
+      "touched": 0,
+      "residentRegion": 0,
+      "faults": 8254,
+      "pageins": 4,
+      "virtualMain": 500964474880,
+      "rssMain": 118276096,
+      "metricsOk": true,
+      "residencyOk": true,
+      "pid": 29890
+    },
+    "proof": {
+      "fifo4": 10,
+      "fifo3": 9,
+      "pass": 1,
+      "lru4": 8,
+      "invalidRejected": 3
+    },
+    "engine": "Eskiu",
+    "pid": 29890,
+    "vmmapExit": 0,
+    "footprintExit": 0
+  },
+  {
+    "stage": "idle",
+    "metrics": {
+      "pageSize": 16384,
+      "reserved": 0,
+      "touched": 0,
+      "residentRegion": 0,
+      "faults": 8253,
+      "pageins": 0,
+      "virtualMain": 500966227968,
+      "rssMain": 117915648,
+      "metricsOk": true,
+      "residencyOk": true,
+      "pid": 29901
+    },
+    "proof": {
+      "fifo4": 10,
+      "fifo3": 9,
+      "pass": 1,
+      "lru4": 8,
+      "invalidRejected": 3
+    },
+    "engine": "Rust",
+    "pid": 29901,
+    "vmmapExit": 0,
+    "footprintExit": 0
+  }
+]

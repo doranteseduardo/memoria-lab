@@ -1,0 +1,115 @@
+Extractos de vmmap -fullStacks con MallocStackLogging. Se usan para localizar asignaciones, no para comparar consumo.
+
+Malloc Large (empty)       7679000000-76792a8000   [ 2720K  2704K  2704K     0K] rw-/rwx SM=PRV      object_id 837173de
+    Call stack: 
+0   libsystem_kernel.dylib                0x193a83a70 mach_vm_map + 288
+1   libsystem_malloc.dylib                0x1953c7f28 _xzm_range_group_alloc_anywhere_segment + 148
+2   libsystem_malloc.dylib                0x1953cb120 _xzm_segment_group_alloc_segment + 488
+3   libsystem_malloc.dylib                0x1953c8cfc xzm_segment_group_alloc_chunk + 1332
+4   libsystem_malloc.dylib                0x1953e8840 _xzm_malloc_large_huge + 968
+5   com.apple.MallocStackLogging          0x1b2d24528 stack_logging_lite_calloc + 208
+6   libsystem_malloc.dylib                0x1953f4a8c _malloc_zone_calloc_instrumented_or_legacy + 132
+7   libsystem_malloc.dylib                0x1953d3f5c _calloc + 88
+8   com.apple.CoreGraphics                0x19547636c RIPLayerCreate + 272
+9   com.apple.CoreGraphics                0x1954917b8 ripc_BeginLayer + 1080
+10  com.apple.CoreGraphics                0x195490ec8 CGContextBeginTransparencyLayerWithRect + 120
+11  com.apple.CoreGraphics                0x195490e3c CGContextBeginTransparencyLayer + 200
+12  com.apple.AppKit                      0x19e4afa58 __drawnFocusRingBitmapForTime_block_invoke_2 + 124
+13  com.apple.AppKit                      0x19d927328 +[NSAppearance _performWithCurrentAppearance:usingBlock:] + 72
+14  com.apple.AppKit                      0x19e4af9cc __drawnFocusRingBitmapForTime_block_invoke + 148
+15  com.apple.AppKit                      0x19d95a61c -[NSFocusStack performWithFocusView:inWindow:usingBlock:] + 96
+16  com.apple.AppKit                      0x19da8c848 +[_NSAutomaticFocusRing showForView:forceRect:isAccessibilityRequest:] + 2012
+17  com.apple.AppKit                      0x19da5a6a0 +[_NSAutomaticFocusRing setActiveFirstResponderChanged] + 220
+18  com.apple.AppKit                      0x19db82bbc ___NSPostActiveFirstResponderChanged_block_invoke + 32
+19  com.apple.CoreFoundation              0x197c8cca0 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__ + 36
+20  com.apple.CoreFoundation              0x197c8cb98 __CFRunLoopDoObservers + 648
+21  com.apple.CoreFoundation              0x197c8c184 __CFRunLoopRun + 776
+22  com.apple.CoreFoundation              0x197d66c10 _CFRunLoopRunSpecificWithOptions + 536
+23  com.apple.HIToolbox                   0x1a24445e0 RunCurrentEventLoopInMode + 320
+24  com.apple.HIToolbox                   0x1a244796c ReceiveNextEventCommon + 492
+25  com.apple.HIToolbox                   0x1a25cddb8 _BlockUntilNextEventMatchingListInMode + 48
+26  com.apple.AppKit                      0x19dc788c0 _DPSBlockUntilNextEventMatchingListInMode + 292
+27  com.apple.AppKit                      0x19d93759c _DPSNextEvent + 576
+28  com.apple.AppKit                      0x19e0ce5f8 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 832
+29  com.apple.AppKit                      0x19e0ce0e8 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 344
+30  com.apple.AppKit                      0x19d92a920 -[NSApplication run] + 396
+31  engine                                0x1020d1558 lab_run + 324
+32  dyld                                  0x1939f4d7c start + 6652 
+
+Malloc Large (empty)       7679400000-76797d4000   [ 3920K  2560K  2560K     0K] rw-/rwx SM=PRV      object_id 75ff7174
+    Call stack: 
+0   libsystem_kernel.dylib                0x193a83a70 mach_vm_map + 288
+1   libsystem_malloc.dylib                0x1953c7f28 _xzm_range_group_alloc_anywhere_segment + 148
+2   libsystem_malloc.dylib                0x1953cb120 _xzm_segment_group_alloc_segment + 488
+3   libsystem_malloc.dylib                0x1953c8cfc xzm_segment_group_alloc_chunk + 1332
+4   libsystem_malloc.dylib                0x1953e8840 _xzm_malloc_large_huge + 968
+5   com.apple.MallocStackLogging          0x1b2d243e0 stack_logging_lite_malloc + 108
+6   libsystem_malloc.dylib                0x1953f489c _malloc_zone_malloc_instrumented_or_legacy + 152
+7   libsystem_malloc.dylib                0x1953d3ef4 _malloc + 96
+8   com.apple.vImage                      0x1a69435e4 vImageMax_Planar8 + 352
+9   com.apple.vImage                      0x1a6943418 vImageDilate_Planar8 + 3624
+10  com.apple.CoreGraphics                0x195495cb8 rips_f_BlurRingRoundedDilation + 1052
+11  com.apple.CoreGraphics                0x195495210 rips_f_DrawRing + 1408
+12  com.apple.CoreGraphics                0x195494c84 rips_f_BltImage + 72
+13  com.apple.CoreGraphics                0x1954928d8 ripc_EndLayer + 968
+14  com.apple.CoreGraphics                0x195492444 CGContextEndTransparencyLayer + 84
+15  com.apple.AppKit                      0x19e4afa70 __drawnFocusRingBitmapForTime_block_invoke_2 + 148
+16  com.apple.AppKit                      0x19d927328 +[NSAppearance _performWithCurrentAppearance:usingBlock:] + 72
+17  com.apple.AppKit                      0x19e4af9cc __drawnFocusRingBitmapForTime_block_invoke + 148
+18  com.apple.AppKit                      0x19d95a61c -[NSFocusStack performWithFocusView:inWindow:usingBlock:] + 96
+19  com.apple.AppKit                      0x19da8c848 +[_NSAutomaticFocusRing showForView:forceRect:isAccessibilityRequest:] + 2012
+20  com.apple.AppKit                      0x19da5a6a0 +[_NSAutomaticFocusRing setActiveFirstResponderChanged] + 220
+21  com.apple.AppKit                      0x19db82bbc ___NSPostActiveFirstResponderChanged_block_invoke + 32
+22  com.apple.CoreFoundation              0x197c8cca0 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__ + 36
+23  com.apple.CoreFoundation              0x197c8cb98 __CFRunLoopDoObservers + 648
+24  com.apple.CoreFoundation              0x197c8c184 __CFRunLoopRun + 776
+25  com.apple.CoreFoundation              0x197d66c10 _CFRunLoopRunSpecificWithOptions + 536
+26  com.apple.HIToolbox                   0x1a24445e0 RunCurrentEventLoopInMode + 320
+27  com.apple.HIToolbox                   0x1a244796c ReceiveNextEventCommon + 492
+28  com.apple.HIToolbox                   0x1a25cddb8 _BlockUntilNextEventMatchingListInMode + 48
+29  com.apple.AppKit                      0x19dc788c0 _DPSBlockUntilNextEventMatchingListInMode + 292
+30  com.apple.AppKit                      0x19d93759c _DPSNextEvent + 576
+31  com.apple.AppKit                      0x19e0ce5f8 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 832
+32  com.apple.AppKit                      0x19e0ce0e8 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 344
+33  com.apple.AppKit                      0x19d92a920 -[NSApplication run] + 396
+34  engine                                0x1020d1558 lab_run + 324
+35  dyld                                  0x1939f4d7c start + 6652 
+
+Malloc Large (empty)       7679800000-7679d1c000   [ 5232K  2192K  2192K     0K] rw-/rwx SM=PRV      object_id fbd50c61
+    Call stack: 
+0   libsystem_kernel.dylib                0x193a83a70 mach_vm_map + 288
+1   libsystem_malloc.dylib                0x1953c7f28 _xzm_range_group_alloc_anywhere_segment + 148
+2   libsystem_malloc.dylib                0x1953cb120 _xzm_segment_group_alloc_segment + 488
+3   libsystem_malloc.dylib                0x1953c8cfc xzm_segment_group_alloc_chunk + 1332
+4   libsystem_malloc.dylib                0x1953e8840 _xzm_malloc_large_huge + 968
+5   com.apple.MallocStackLogging          0x1b2d243e0 stack_logging_lite_malloc + 108
+6   libsystem_malloc.dylib                0x1953f489c _malloc_zone_malloc_instrumented_or_legacy + 152
+7   libsystem_malloc.dylib                0x1953d3ef4 _malloc + 96
+8   com.apple.vImage                      0x1a69435e4 vImageMax_Planar8 + 352
+9   com.apple.vImage                      0x1a6943444 vImageDilate_Planar8 + 3668
+10  com.apple.CoreGraphics                0x195495cb8 rips_f_BlurRingRoundedDilation + 1052
+11  com.apple.CoreGraphics                0x195495210 rips_f_DrawRing + 1408
+12  com.apple.CoreGraphics                0x195494c84 rips_f_BltImage + 72
+13  com.apple.CoreGraphics                0x1954928d8 ripc_EndLayer + 968
+14  com.apple.CoreGraphics                0x195492444 CGContextEndTransparencyLayer + 84
+15  com.apple.AppKit                      0x19e4afa70 __drawnFocusRingBitmapForTime_block_invoke_2 + 148
+16  com.apple.AppKit                      0x19d927328 +[NSAppearance _performWithCurrentAppearance:usingBlock:] + 72
+17  com.apple.AppKit                      0x19e4af9cc __drawnFocusRingBitmapForTime_block_invoke + 148
+18  com.apple.AppKit                      0x19d95a61c -[NSFocusStack performWithFocusView:inWindow:usingBlock:] + 96
+19  com.apple.AppKit                      0x19da8c848 +[_NSAutomaticFocusRing showForView:forceRect:isAccessibilityRequest:] + 2012
+20  com.apple.AppKit                      0x19da5a6a0 +[_NSAutomaticFocusRing setActiveFirstResponderChanged] + 220
+21  com.apple.AppKit                      0x19db82bbc ___NSPostActiveFirstResponderChanged_block_invoke + 32
+22  com.apple.CoreFoundation              0x197c8cca0 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__ + 36
+23  com.apple.CoreFoundation              0x197c8cb98 __CFRunLoopDoObservers + 648
+24  com.apple.CoreFoundation              0x197c8c184 __CFRunLoopRun + 776
+25  com.apple.CoreFoundation              0x197d66c10 _CFRunLoopRunSpecificWithOptions + 536
+26  com.apple.HIToolbox                   0x1a24445e0 RunCurrentEventLoopInMode + 320
+27  com.apple.HIToolbox                   0x1a244796c ReceiveNextEventCommon + 492
+28  com.apple.HIToolbox                   0x1a25cddb8 _BlockUntilNextEventMatchingListInMode + 48
+29  com.apple.AppKit                      0x19dc788c0 _DPSBlockUntilNextEventMatchingListInMode + 292
+30  com.apple.AppKit                      0x19d93759c _DPSNextEvent + 576
+31  com.apple.AppKit                      0x19e0ce5f8 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 832
+32  com.apple.AppKit                      0x19e0ce0e8 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 344
+33  com.apple.AppKit                      0x19d92a920 -[NSApplication run] + 396
+34  engine                                0x1020d1558 lab_run + 324
+35  dyld                                  0x1939f4d7c start + 6652 

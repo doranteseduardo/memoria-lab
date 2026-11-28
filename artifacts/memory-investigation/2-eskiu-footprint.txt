@@ -1,0 +1,49 @@
+======================================================================
+engine [29882]: 64-bit    Footprint: 53134392 B (16384 bytes per page)
+======================================================================
+
+      Dirty         Clean   Reclaimable    Regions    Category
+        ---           ---           ---        ---    ---
+ 29556736 B           0 B           0 B         16    Malloc Small
+  5373952 B           0 B           0 B          3    Malloc Large
+  4145152 B           0 B           0 B         32    Untagged
+  2899968 B           0 B      163840 B         44    CoreAnimation
+  2067512 B           0 B           0 B        999    __DATA_DIRTY
+  1732460 B           0 B           0 B       1013    __DATA
+  1589248 B           0 B           0 B         13    Malloc Metadata
+   966656 B           0 B           0 B          1    IOSurface
+   835584 B           0 B           0 B          7    CoreUI Image Data
+   754744 B           0 B           0 B          1    page table
+   680833 B           0 B           0 B        535    __AUTH
+   540672 B           0 B       65536 B         32    Stack
+   442368 B           0 B       16384 B          1    Dispatch Continuations
+   393216 B    23461888 B           0 B         37    mapped file
+   327680 B           0 B           0 B          1    Malloc Tiny
+   217819 B           0 B           0 B       2691    unused dyld shared cache area
+   131072 B           0 B           0 B          1    Accelerate Framework
+   131000 B           0 B           0 B          4    __TPRO_CONST
+    65536 B           0 B           0 B          2    IOAccelerator
+    49152 B           0 B           0 B          3    CoreGraphics
+    49152 B           0 B           0 B          6    IOKit
+    36424 B           0 B           0 B          1    __OBJC_RW
+    32768 B           0 B           0 B          1    Activity Tracing
+    32768 B           0 B           0 B          1    CoreServices
+    16384 B           0 B       16384 B          2    Foundation
+    16384 B           0 B           0 B          1    Deferred Reclaim
+    16384 B           0 B           0 B          1    OS Alloc Once
+    16384 B           0 B           0 B          2    IOAccelerator (graphics)
+    16384 B           0 B           0 B          1    ColorSync
+        0 B       81920 B           0 B       1147    __TEXT
+        0 B       32768 B           0 B          3    __LINKEDIT
+        0 B       16384 B           0 B       1060    __DATA_CONST
+        0 B           0 B           0 B          1    __OBJC_RO
+        0 B           0 B           0 B          1    __FONT_DATA
+        0 B           0 B           0 B          1    __CTF
+        0 B           0 B           0 B       1054    __AUTH_CONST
+        ---           ---           ---        ---    ---
+ 53134392 B    23592960 B      262144 B       8721    TOTAL
+
+Auxiliary data:
+    phys_footprint: 53134392 B
+    phys_footprint_peak: 57263160 B
+
